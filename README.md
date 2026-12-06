@@ -1,16 +1,41 @@
-## Hi there 👋
+# Hi, I'm Wandile Njikelane 👋
 
-<!--
-**Wandile-Njikelane/wandile-njikelane** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Graduate Software Engineer | Systems Development
 
-Here are some ideas to get you started:
+I am a Diploma in Systems Development graduate from Boston City Campus (2026), passionate about software development, programming and building practical technology solutions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy solving problems, developing applications and continuously expanding my technical knowledge.
+
+## 💻 Technical Skills
+
+- Java
+- PHP
+- JavaScript
+- HTML
+- CSS
+- MySQL
+
+## 🎓 Education
+
+**Diploma in Systems Development**  
+Boston City Campus | 2026
+
+## 🚀 Career Interests
+
+- Software Engineering
+- Software Development
+- Backend Development
+- Web Development
+- Database Management
+
+## 🌍 About My Career Goals
+
+I am looking for Graduate Software Developer, Junior Software Developer and Software Engineer opportunities where I can apply my technical knowledge, gain industry experience and contribute to innovative software solutions.
+
+## 📫 Connect With Me
+
+- LinkedIn: www.linkedin.com/in/wandile-njikelane-632064451
+- Email: njikswandy@gmail.com
+- Location: Johannesburg, South Africa
+
+
