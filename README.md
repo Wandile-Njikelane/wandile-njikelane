@@ -1,6 +1,6 @@
 # Hi, I'm Wandile Njikelane 👋
 
-### Graduate Software Engineer | Systems Development
+### Graduate Software Developer | Systems Development
 
 I am a Diploma in Systems Development graduate from Boston City Campus (2026), passionate about software development, programming and building practical technology solutions.
 
